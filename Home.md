@@ -1,0 +1,1 @@
+Code modified to blink LED: https://learn.adafruit.com/adafruit-arduino-lesson-2-leds/blinking-the-led 
